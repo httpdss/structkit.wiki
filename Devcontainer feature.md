@@ -1,4 +1,4 @@
-# Devcontainer feature
+<!-- markdownlint-disable MD041 -->
 
 If you want to include STRUCT in your devcontainer feature, you can do so by adding the following to your `devcontainer.json` file:
 

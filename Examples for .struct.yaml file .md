@@ -1,4 +1,4 @@
-# Examples for .struct.yaml file
+<!-- markdownlint-disable MD041 -->
 
 This page provides practical examples for constructing `.struct.yaml` files to automate project structure creation with STRUCT.
 

@@ -1,4 +1,4 @@
-# Welcome to the STRUCT Wiki
+<!-- markdownlint-disable MD041 -->
 
 ## 🚀 What is STRUCT?
 
