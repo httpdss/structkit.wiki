@@ -13,5 +13,25 @@
   "mounts": [
     "type=bind,source=${localWorkspaceFolder},target=/work",
     "type=bind,source=/home/${localEnv:USER}/.ssh,target=/home/vscode/.ssh"
-  ]
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Github.copilot",
+        "kameshkotwani.google-search",
+        "redhat.vscode-yaml",
+        "esbenp.prettier-vscode",
+        "editorconfig.editorconfig",
+        "davidanson.vscode-markdownlint",
+        "gruntfuggly.todo-tree"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "[*.md]": {
+          "editor.defaultFormatter": "davidanson.vscode-markdownlint"
+        }
+      }
+    }
+  }
 }
