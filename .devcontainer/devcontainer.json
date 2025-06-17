@@ -9,5 +9,9 @@
       "version": "v0.14.0"
     },
     "ghcr.io/httpdss/devcontainers-features/struct:latest": {}
-  }
+  },
+  "mounts": [
+    "type=bind,source=${localWorkspaceFolder},target=/work",
+    "type=bind,source=/home/${localEnv:USER}/.ssh,target=/home/vscode/.ssh"
+  ]
 }
