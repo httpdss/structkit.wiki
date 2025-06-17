@@ -1,0 +1,7 @@
+folders:
+  - ./:
+      struct:
+        - configs/devcontainer
+        - configs/editor-config
+        - configs/prettier
+        - github/workflows/run-struct

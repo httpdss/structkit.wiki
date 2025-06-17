@@ -1,0 +1,13 @@
+{
+  "name": "Python 3",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "installTools": false
+    },
+    "ghcr.io/lentzi90/features/yamlfmt:0": {
+      "version": "v0.14.0"
+    },
+    "ghcr.io/httpdss/devcontainers-features/struct:latest": {}
+  }
+}
